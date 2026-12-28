@@ -1,0 +1,166 @@
+plugins:
+  - 'rubocop-factory_bot'
+  - 'rubocop-rake'
+  - 'rubocop-rspec'
+  #  - 'rubocop-rails'
+  #  - 'rubocop-rspec_rails'
+
+AllCops:
+  NewCops: enable
+  Exclude:
+    - 'bin/*'
+    - 'config/**/*'
+    - 'db/**/*'
+    - 'Gemfile.lock'
+    - 'lib/tasks/debug.rake'
+    - 'sandbox/**/*'
+    - 'spec/fixtures/**/*'
+    - 'tmp/**/*'
+    - 'vendor/**/*'
+
+Bundler/OrderedGems:
+  Enabled: false
+
+Layout/AccessModifierIndentation:
+  EnforcedStyle: 'outdent'
+Layout/CaseIndentation:
+  EnforcedStyle: end
+  IndentOneStep: true
+Layout/EmptyLineAfterGuardClause:
+  Enabled: false
+Layout/EmptyLinesAroundExceptionHandlingKeywords:
+  Enabled: false
+Layout/ExtraSpacing:
+  AllowBeforeTrailingComments: true
+Layout/FirstArrayElementIndentation:
+  EnforcedStyle: 'consistent'
+Layout/HashAlignment:
+  Enabled: false
+Layout/MultilineMethodCallIndentation:
+  EnforcedStyle: indented_relative_to_receiver
+  IndentationWidth: 2
+#Layout/LineContinuationLeadingSpace:
+#  Exclude:
+#    - 'spec/matchers.rb'
+Layout/LineEndStringConcatenationIndentation:
+  Enabled: false
+Layout/LineLength:
+  Max: 132
+Layout/SpaceBeforeBlockBraces:
+  Enabled: false
+#Layout/SpaceBeforeSemicolon:
+#  Enabled: false
+#Layout/SpaceInsideArrayLiteralBrackets:
+#  Enabled: false
+#Layout/SpaceInsideHashLiteralBraces:
+#  Enabled: false
+#Layout/SpaceInsideRangeLiteral:
+#  Enabled: false
+
+#Metrics/AbcSize:
+#  Enabled: false
+#Metrics/BlockLength:
+#  Max: 35
+#Metrics/BlockNesting:
+#  Max: 35
+#Metrics/ClassLength:
+#  Max: 200
+#Metrics/CyclomaticComplexity:
+#  Max: 20
+#Metrics/ModuleLength:
+#  Max: 720
+Metrics/MethodLength:
+  Max: 50
+#Metrics/ParameterLists:
+#  Max: 8
+#Metrics/PerceivedComplexity:
+#  Max: 12
+
+#Naming/PredicateMethod:
+#  Enabled: false
+
+#Rails/DynamicFindBy:
+#  AllowedMethods:
+#    - find_by_id_or_slug
+#Rails/HasAndBelongsToMany:
+#  Enabled: false
+#Rails/I18nLocaleTexts:
+#  Enabled: false
+#Rails/SkipsModelValidations:
+#  Enabled: false
+#Rails/SquishedSQLHeredocs:
+#  Enabled: false
+#Rails/TimeZone:
+#  Enabled: false
+#Rails/UnknownEnv:
+#  Environments: ['test', 'development', 'staging', 'production']
+#Rails/WhereNotWithMultipleConditions:
+#  Enabled: false
+
+#RSpec/AnyInstance:
+#  Enabled: false
+RSpec/DescribedClass:
+  #  Exclude:  [
+  #    '**/spec/features/**/*', '**/spec/requests/**/*', '**/spec/routing/**/*', '**/spec/system/**/*', '**/spec/views/**/*',
+  #    '**/spec/config/**/*'
+  #  ]
+  Enabled: false
+#RSpec/ExampleLength:
+#  Max: 50
+RSpec/MessageSpies:
+  Enabled: false
+RSpec/MultipleExpectations:
+  Enabled: false
+#RSpec/MultipleMemoizedHelpers:
+#  Max: 10
+RSpec/SortMetadata:
+  Enabled: false
+RSpec/StubbedMock:
+  Enabled: false
+
+#Style/AccessorGrouping:
+#  Enabled: false
+Style/ClassAndModuleChildren:
+  Enabled: false
+#Style/CommentedKeyword:
+#  Enabled: false
+Style/Documentation:
+  Enabled: false
+Style/EmptyClassDefinition:
+  AllowedParentClasses: ['StandardError']
+#Style/FrozenStringLiteralComment:
+#  Exclude:
+#    - 'Gemfile'
+#    - 'Rakefile'
+#    - 'config.ru'
+#    - 'lib/tasks/*.rake'
+Style/GuardClause:
+  MinBodyLength: 3
+Style/IfUnlessModifier:
+  Enabled: false
+Style/Lambda:
+  EnforcedStyle: literal
+Style/LambdaCall:
+  Enabled: false
+Style/ModuleFunction:
+  Enabled: false
+Style/NumericLiterals:
+  MinDigits: 8
+#Style/RedundantSelf:
+#  Enabled: false
+Style/RegexpLiteral:
+  EnforcedStyle: mixed
+Style/RescueStandardError:
+  EnforcedStyle: implicit
+#Style/SafeNavigationChainLength:
+#  Max: 3
+Style/StringLiterals:
+  Enabled: false
+Style/TernaryParentheses:
+  EnforcedStyle: require_parentheses_when_complex
+Style/TrailingCommaInArguments:
+  Enabled: false
+Style/TrailingCommaInArrayLiteral:
+  Enabled: false
+Style/TrailingCommaInHashLiteral:
+  Enabled: false
